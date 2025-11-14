@@ -1,0 +1,65 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Classified Love</title>
+<link rel="stylesheet" href="style.css" />
+<script defer src="script.js"></script>
+</head>
+<body>
+<audio id="bg-music" autoplay loop>
+<source src="music.mp3" type="audio/mpeg" />
+</audio>
+
+<div id="password-screen">
+<div class="lock-box">
+<h2>Enter Access Code</h2>
+<input type="password" id="pass-input" placeholder="Password" />
+<button onclick="unlock()">Unlock</button>
+</div>
+</div>
+
+<div id="content" style="display:none;">
+<header class="hero">
+<h1>My Classified Love</h1>
+<p>This world belongs to you.</p>
+</header>
+
+<section class="card">
+<h2>📸 Image Gallery</h2>
+<div class="gallery">
+<div class="placeholder"><img src="WhatsApp Image 2025-11-13 at 08.39.16_b1bbfc11.jpg" alt=""></div>
+<div class="placeholder"><img src="WhatsApp Image 2025-11-13 at 06.58.32_39efb185.jpg" alt=""></div>
+<div class="placeholder"><img src="IMG-20251113-WA0023.jpg" alt=""></div>
+</div>
+</section>
+
+<section class="card">
+<h2>🎥 Videos</h2>
+<div class="gallery">
+<div class="placeholder"><video src="VID-20251113-WA0012.mp4" autoplay loop muted></video></div>
+</div>
+</section>
+
+<section class="card">
+<h2>💌 Love Letter</h2>
+<p id="love-letter"></p>
+</section>
+
+<section class="card timeline">
+<h2>🕒 Our Timeline</h2>
+<ul>
+<li><strong>Day we met:</strong> A universe began.</li>
+<li><strong>First smile:</strong> My heart learned its purpose.</li>
+<li><strong>Now:</strong> Loving you more every second.</li>
+</ul>
+</section>
+
+<footer>
+© 2025 — For my wife only.
+</footer>
+</div>
+</body>
+</html>
